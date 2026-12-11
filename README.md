@@ -1,9 +1,8 @@
 # Hi, I'm Chi 👋 — I make Cheezy Icons
 
-🍎 **iOS icon packs** — handcrafted sets on [Gumroad](https://tranlinh0.gumroad.com) (Liquid Glass 182, Polka Pop, Kawaii Doodle Pastel)
+🍎 **iOS icon packs** — handcrafted sets on [Gumroad](https://tranlinh0.gumroad.com) 
 🔮 **Thiên Thư** — Vietnamese astrology app: Tử Vi (109 stars), numerology, Tarot, I Ching → https://cheezy-icons.web.app/tu-vi/
-☕ **Chillzy Café 3D** — a cozy café game that runs in the browser
-🎮 **Web games & tools** — word games, travel tracking, cashback helpers
+🎮 **Web games & tools** — games, travel tracking, cashback helpers
 🏆 **make.fun bounties** — building and shipping in the open
 
 ## Featured projects
